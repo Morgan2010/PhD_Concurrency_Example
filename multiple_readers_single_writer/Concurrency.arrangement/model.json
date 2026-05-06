@@ -1,0 +1,11 @@
+{
+    "clocks": [
+        {
+            "name": "clk",
+            "frequency": "5 MHz"
+        }
+    ],
+    "externalVariables": "x: in std_logic_vector(3 downto 0);\ny: out std_logic;",
+    "machines": [],
+    "globalVariables": ""
+}
