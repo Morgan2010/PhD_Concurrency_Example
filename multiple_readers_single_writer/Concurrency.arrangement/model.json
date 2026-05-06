@@ -5,7 +5,44 @@
             "frequency": "5 MHz"
         }
     ],
-    "externalVariables": "x: in std_logic_vector(3 downto 0);\ny: out std_logic;",
-    "machines": [],
+    "externalVariables": "x: in std_logic_vector(3 downto 0);\ny: out std_logic;\nz: out std_logic;",
+    "machines": [
+        {
+            "name": "LLFSMA_Instance",
+            "path": "machines/LLFSMA.machine",
+            "mappings": [
+                {
+                    "source": "clk",
+                    "destination": "clk"
+                },
+                {
+                    "source": "x",
+                    "destination": "x"
+                },
+                {
+                    "source": "y",
+                    "destination": "y"
+                }
+            ]
+        },
+        {
+            "name": "LLFSMB_Instance",
+            "path": "machines/LLFSMB.machine",
+            "mappings": [
+                {
+                    "source": "clk",
+                    "destination": "clk"
+                },
+                {
+                    "source": "x",
+                    "destination": "x"
+                },
+                {
+                    "source": "z",
+                    "destination": "z"
+                }
+            ]
+        }
+    ],
     "globalVariables": ""
 }
