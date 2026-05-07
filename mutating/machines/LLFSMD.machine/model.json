@@ -1,0 +1,45 @@
+{
+    "states": [
+        {
+            "name": "Initial",
+            "variables": "",
+            "externalVariables": "y\nz",
+            "actions": [
+                {
+                    "name": "Internal",
+                    "code": "z <= not y;"
+                },
+                {
+                    "name": "OnEntry",
+                    "code": ""
+                },
+                {
+                    "name": "OnExit",
+                    "code": ""
+                }
+            ],
+            "layout": {
+                "position": {
+                    "x": 331,
+                    "y": 177
+                },
+                "dimensions": {
+                    "x": 200,
+                    "y": 100
+                }
+            }
+        }
+    ],
+    "externalVariables": "y: in std_logic;\nz: out std_logic;",
+    "machineVariables": "",
+    "includes": "library IEEE;\nuse IEEE.std_logic_1164.all;",
+    "transitions": [
+    ],
+    "initialState": "Initial",
+    "clocks": [
+        {
+            "name": "clk",
+            "frequency": "5 MHz"
+        }
+    ]
+}

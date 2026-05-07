@@ -1,0 +1,48 @@
+{
+    "clocks": [
+        {
+            "name": "clk",
+            "frequency": "5 MHz"
+        }
+    ],
+    "externalVariables": "x: in std_logic_vector(3 downto 0);\nz: out std_logic;",
+    "machines": [
+        {
+            "name": "LLFSMC_Instance",
+            "path": "machines/LLFSMC.machine",
+            "mappings": [
+                {
+                    "source": "clk",
+                    "destination": "clk"
+                },
+                {
+                    "source": "x",
+                    "destination": "x"
+                },
+                {
+                    "source": "y",
+                    "destination": "y"
+                }
+            ]
+        },
+        {
+            "name": "LLFSMD_Instance",
+            "path": "machines/LLFSMD.machine",
+            "mappings": [
+                {
+                    "source": "clk",
+                    "destination": "clk"
+                },
+                {
+                    "source": "y",
+                    "destination": "y"
+                },
+                {
+                    "source": "z",
+                    "destination": "z"
+                }
+            ]
+        }
+    ],
+    "globalVariables": "signal y: std_logic;"
+}
